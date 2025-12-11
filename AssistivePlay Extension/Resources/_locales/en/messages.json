@@ -1,0 +1,10 @@
+{
+    "extension_name": {
+        "message": "AssistivePlay Extension",
+        "description": "The display name for the extension."
+    },
+    "extension_description": {
+        "message": "Enhanced video controls for Safari. Adjust speed, volume boost, filters, A-B loop, and more with a beautiful floating interface.",
+        "description": "Description of what the extension does."
+    }
+}
